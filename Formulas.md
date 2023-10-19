@@ -1,3 +1,4 @@
+## Ripple
 Formula to perform a ripple animation. Fancy effect for showing parts animating in to place all at once rather than one by one.
 
 ### Formula 
